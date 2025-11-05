@@ -2,7 +2,7 @@
 $host = 'localhost';
 $db   = 'webdev-main';
 $user = 'root';
-$pass = '';
+$pass = '1234';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
